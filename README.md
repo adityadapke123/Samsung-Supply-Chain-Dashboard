@@ -1,42 +1,40 @@
 # Samsung Supply Chain & Logistics Analytics
 
-**Operational Analytics | Supply Chain Management | Business Intelligence**
+**Supply Chain Analytics | Operational Performance | Business Intelligence**
 
-A Power BI analytics project designed to monitor financial performance, inventory, supplier performance, shipments and customer activity through a centralized dashboard.
+A Power BI project designed to analyze financial performance, inventory, supplier performance, shipments and customer activity through a centralized dashboard.
 
 ## Dashboard Preview
 
-![Supply Chain Dashboard](Screenshot%202026-05-27%20011412.png)
+![Samsung Supply Chain Dashboard](Dashboard_Preview.png)
 
 ## Business Problem
 
-Supply chain operations generate data across procurement, production, inventory, shipments and sales.
+Supply chain operations generate data across procurement, production, inventory, shipments and sales. Analyzing these activities separately makes it difficult to understand overall operational and financial performance.
 
-Analyzing these areas separately can make it difficult to identify operational inefficiencies and understand overall business performance.
-
-This project brings these areas together into a centralized reporting dashboard to support business analysis and operational decision-making.
+This project consolidates key business metrics into a centralized dashboard to support operational analysis and business decision-making.
 
 ## Business Objectives
 
 - Monitor revenue, profit and profitability.
-- Analyze supplier lead times.
+- Evaluate supplier lead times.
 - Track inventory levels across products.
 - Monitor shipment and delivery quantities.
-- Compare revenue across customer sales channels.
-- Provide a centralized view of supply chain performance.
+- Compare revenue across sales channels.
+- Provide a consolidated view of supply chain performance.
 
 ## Tools and Technologies
 
 | Tool | Application |
 |---|---|
 | Excel | Dataset exploration |
-| Power BI | Data visualization and reporting |
+| Power BI | Data visualization and dashboard development |
 | DAX | KPI calculations |
 | Data Modeling | Analysis across related business datasets |
 
 ## Dataset Structure
 
-The repository contains ten CSV files covering different areas of supply chain operations.
+The project contains ten CSV files representing different areas of supply chain operations.
 
 ### Dimension Tables
 
@@ -58,13 +56,13 @@ The repository contains ten CSV files covering different areas of supply chain o
 | fact_sales.csv | Sales records |
 | fact_shipment.csv | Shipment records |
 
-## Dashboard KPIs
+## Key Performance Indicators
 
-| Metric | Displayed Result |
+| Metric | Dashboard Result |
 |---|---:|
 | Total Revenue | 176.95M |
 | Total Profit | 48.56M |
-| Profit Margin (approximately) | 27% |
+| Profit Margin | 27.44% |
 | Order Quantity | 129K |
 | Sales Quantity | 187K |
 | Total Shipments | 8K |
@@ -72,17 +70,25 @@ The repository contains ten CSV files covering different areas of supply chain o
 | Delivered Quantity | 187K |
 | Inventory Value | 160K |
 
-Values are taken from the existing dashboard preview. Currency and quantity units should be confirmed against the dataset.
+Values are displayed using the dashboard's existing number formatting. Currency and quantity units require confirmation against the dataset.
+
+## KPI Calculation
+
+Profit margin is calculated using the following DAX measure:
+
+    Profit Margin % = DIVIDE([Profit], [Total_Revenue])
+
+The result is formatted as a percentage.
 
 ## Business Insights
 
 ### Financial Performance
 
-The dashboard reports total revenue of 176.95 million and profit of 48.56 million, indicating an overall profit margin of approximately 27%.
+The dashboard reports revenue of 176.95 million and profit of 48.56 million, resulting in a profit margin of 27.44%.
 
 ### Sales Channel Performance
 
-Amazon shows the highest revenue among the sales channels displayed in the dashboard.
+Amazon records the highest revenue among the sales channels displayed in the dashboard.
 
 ### Inventory Analysis
 
@@ -90,29 +96,39 @@ Product-level inventory visualization highlights differences in stock allocation
 
 ### Supplier Performance
 
-Supplier lead-time comparisons provide a starting point for evaluating procurement performance and identifying potential delays.
+Supplier lead-time comparisons provide a starting point for evaluating procurement performance and identifying potential operational delays.
 
 ## Business Recommendations
 
 - Monitor profitability alongside revenue growth.
-- Review stock allocation across product categories.
-- Track supplier lead times to identify potential procurement bottlenecks.
+- Review inventory allocation across product categories.
+- Track supplier lead times to identify procurement bottlenecks.
 - Compare sales channel performance to support business planning.
 - Investigate shipment and delivery discrepancies using consistent KPI definitions.
 
-## Repository Contents
+## Repository Structure
 
-- Dashboard screenshot
-- Customer, date, facility, product and supplier datasets
-- Inventory, procurement, production, sales and shipment datasets
-- Project documentation
+| File | Description |
+|---|---|
+| Samsung_Supply_Chain_Analytics.pbix | Original Power BI report |
+| Dashboard_Preview.png | Updated dashboard screenshot |
+| dim_*.csv | Dimension datasets |
+| fact_*.csv | Transaction and operational datasets |
+| README.md | Project documentation |
+
+## How to Explore the Project
+
+1. Download the Power BI file and CSV datasets.
+2. Open the report using Power BI Desktop.
+3. Update the local dataset paths in Power Query if required.
+4. Explore the dashboard, data model and DAX measures.
 
 ## Project Limitations
 
 - This is an independent portfolio project, not an official Samsung business report.
 - Dataset provenance and measurement units require further confirmation.
-- Dashboard findings represent the available dataset rather than verified Samsung business performance.
-- The original Power BI project file is not currently included in the repository.
+- Findings represent the available dataset rather than verified Samsung business performance.
+- Business recommendations require further operational validation before implementation.
 
 ## Skills Demonstrated
 
